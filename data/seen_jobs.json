@@ -1,11 +1,4 @@
 {
-  "043171cfedd3c075ee066997812fa8560a77bd80": {
-    "company": "Larry H. Miller Company",
-    "first_seen": 1789752356.5813792,
-    "last_seen": 1791235205.694992,
-    "title": "Marketing Intern Destination Homes \u2022 Sandy, UT Part-Time Residential Homes Opens job details in a new tab.",
-    "url": "https://recruiting2.ultipro.com/LAR1002LARM/JobBoard/d4fbefbd-05f1-421e-a347-3e47744680b8/OpportunityDetail?opportunityId=90e75a6b-1ebf-4919-a44d-166fcd819fb1"
-  },
   "235fd857e5f2d4b3b33c7d724e15acfd021a5b70": {
     "company": "Mountain America Credit Union",
     "first_seen": 1792438637.7393982,
@@ -48,17 +41,24 @@
     "title": "Post-Graduate Internal Audit Intern (6 Month Duration)",
     "url": "https://macu.wd5.myworkdayjobs.com/MACU_Careers/job/Sandy-UT/Post-Graduate-Internal-Audit-Intern--6-Month-Duration-_R20027"
   },
+  "3fd8bf590315f57c30c42df8f327875b1b0ceb70": {
+    "company": "L3Harris",
+    "first_seen": 1796420811.2262046,
+    "last_seen": 1796420811.2262046,
+    "title": "Systems Engineer Intern Engineering|Co Op/Intern Mason, OH",
+    "url": "https://careers.l3harris.com/en/job/mason/systems-engineer-intern/4832/104184785392"
+  },
   "4fd441516750add8485cae07f210c780a2a48985": {
     "company": "Podium",
     "first_seen": 1796314415.0798562,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Software Engineering Intern",
     "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524"
   },
   "52baec03e59a3f451ab362adc392202a7a1501c5": {
     "company": "Ancestry",
     "first_seen": 1787959351.9966128,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Software Engineer \u2013 Observability, Co-op",
     "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434"
   },
@@ -79,9 +79,16 @@
   "78db2669636f99755166d1cd12d59f6a49e2148d": {
     "company": "Podium",
     "first_seen": 1796314415.0798562,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Product Intern",
     "url": "https://job-boards.greenhouse.io/podium81/jobs/8395930"
+  },
+  "7979d3f6270dd30c7a00f03e0c89c2df6e0bfa8e": {
+    "company": "L3Harris",
+    "first_seen": 1796420811.2262046,
+    "last_seen": 1796420811.2262046,
+    "title": "Manufacturing Engineering Intern Manufacturing|Co Op/Intern Mason, OH",
+    "url": "https://careers.l3harris.com/en/job/mason/manufacturing-engineering-intern/4832/104184785344"
   },
   "8ea81aece653889b4b7b5054f984710e433e83c2": {
     "company": "Intermountain Health",
@@ -93,14 +100,14 @@
   "90ccaedc615614bf5cf1860ac2af6af4bc00254f": {
     "company": "Lucid Software",
     "first_seen": 1786114161.9470456,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Customer Operations Intern - Part-time Fall 2026",
     "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6135271004"
   },
   "920101114f02e25e5d45d9cba43094ee04d16ed1": {
     "company": "L3Harris",
     "first_seen": 1785967530.8889544,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "New Grads & Interns Become part of our next generation of innovators and leaders",
     "url": "https://careers.l3harris.com/new-grads-and-interns"
   },
@@ -128,7 +135,7 @@
   "b811c6952b4173416a92931abab4727acd35cf0e": {
     "company": "Ancestry",
     "first_seen": 1788542478.204386,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Applied AI Science Co-op - Embedding models and Personalization",
     "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Applied-AI-Science-Co-op---Embedding-models-and-Personalization_R003442"
   },
@@ -139,31 +146,24 @@
     "title": "Product Design Co-op \u2013 International Growth",
     "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Design-Co-op---International-Growth_R003417"
   },
-  "bf3b5df96f567df811999dfebf12745b54fcc5dc": {
-    "company": "Larry H. Miller Company",
-    "first_seen": 1790359850.8189778,
-    "last_seen": 1791235205.694992,
-    "title": "Finance Intern Larry H. Miller Real Estate \u2022 Sandy, UT Part-Time Commercial Residential Opens job details in a new tab.",
-    "url": "https://recruiting2.ultipro.com/LAR1002LARM/JobBoard/5727dee4-9d78-45fe-b5a8-e0daace7bf9a/OpportunityDetail?opportunityId=c7d7579d-5efb-48e3-88a1-29fd32aa85c5"
-  },
   "c2fd029d85119ae63dc76f7284ad6ef667d7570f": {
     "company": "Recursion",
     "first_seen": 1785967530.8889544,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Interested in an internship?",
     "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/7540026"
   },
   "c44a38df6d983432c34520e930f5d0768a0e5b85": {
     "company": "Ancestry",
     "first_seen": 1795818443.759284,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Product Manager Co-op \u2013 DNA to Family History (Bridges)",
     "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505"
   },
   "cd51ea431ff13c785abc2fc241f282db23d25ff7": {
     "company": "Ancestry",
     "first_seen": 1789752356.5813792,
-    "last_seen": 1796314415.0798562,
+    "last_seen": 1796420811.2262046,
     "title": "Data Science - AI Document Understanding, Co-op",
     "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Data-Science---AI-Document-Understanding--Co-op_R003449"
   },
@@ -181,6 +181,13 @@
     "title": "Wealth Management Intern",
     "url": "https://macu.wd5.myworkdayjobs.com/MACU_Careers/job/West-Jordan-UT/Wealth-Management-Intern_R20986"
   },
+  "d568f72543393e9255058caeb3c812fc13df7ee6": {
+    "company": "University of Utah",
+    "first_seen": 1796420811.2262046,
+    "last_seen": 1796420811.2262046,
+    "title": "Intern",
+    "url": "https://utah.peopleadmin.com/postings/212506"
+  },
   "d7e1b4bf4f8119c07c16959f7532d9f878f8a57d": {
     "company": "Larry H. Miller Company",
     "first_seen": 1789752356.5813792,
@@ -195,26 +202,12 @@
     "title": "Product Management Internship - Summer 2027",
     "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004"
   },
-  "e0522bac4a38f1325176eaa65ed23f756b7a625b": {
-    "company": "Larry H. Miller Company",
-    "first_seen": 1789752356.5813792,
-    "last_seen": 1791235205.694992,
-    "title": "Accounting Clerk Intern Larry H. Miller Real Estate \u2022 Sandy, UT Part-Time Commercial Residential Opens job details in a new tab.",
-    "url": "https://recruiting2.ultipro.com/LAR1002LARM/JobBoard/5727dee4-9d78-45fe-b5a8-e0daace7bf9a/OpportunityDetail?opportunityId=98641f2e-992b-4120-b4b3-96fc9f9da391"
-  },
   "e1b4c0cfdb82e349a61c67d0583971bef5946674": {
     "company": "University of Utah",
     "first_seen": 1793658835.2680168,
     "last_seen": 1793658835.2680168,
     "title": "OCHE Intern",
     "url": "https://utah.peopleadmin.com/postings/211636"
-  },
-  "ee19d51727e091162913d74fd66af10b082651ff": {
-    "company": "L3Harris",
-    "first_seen": 1791235205.694992,
-    "last_seen": 1791235205.694992,
-    "title": "Intern, Environmental Health & Safety (Waco, TX) Environmental, Health, &, Safety|Co Op/Intern Waco, TX",
-    "url": "https://careers.l3harris.com/en/job/waco/intern-environmental-health-and-safety-waco-tx/4832/101579721872"
   },
   "fa3a620dc0433f0c80e823f7698dbb9e0be30887": {
     "company": "L3Harris",
