@@ -1,8 +1,8 @@
 # SLC Internship Scraper - Latest Run
 
-_Generated: 2026-12-08T03:18:45.717143+00:00_
+_Generated: 2026-12-10T04:51:29.535750+00:00_
 
 **1 new posting(s)** -- 0 Fall 2026 (starred)
 
-- **University of Utah** -- [Intern](https://utah.peopleadmin.com/postings/212573) -- Unknown location (generic)
+- **Lucid Software** -- [Sales Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/lucidsoftware/jobs/5751217004) -- Salt Lake City, UT (greenhouse)
 
