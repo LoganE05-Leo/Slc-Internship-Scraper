@@ -1,8 +1,9 @@
 # SLC Internship Scraper - Latest Run
 
-_Generated: 2026-12-10T04:51:29.535750+00:00_
+_Generated: 2026-12-12T06:53:44.833198+00:00_
 
-**1 new posting(s)** -- 0 Fall 2026 (starred)
+**2 new posting(s)** -- 0 Fall 2026 (starred)
 
-- **Lucid Software** -- [Sales Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/lucidsoftware/jobs/5751217004) -- Salt Lake City, UT (greenhouse)
+- **Ancestry** -- [AI Discovery Co-Op - Agentic Personalization](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511) -- Remote (workday)
+- **Lucid Software** -- [Customer Experience Intern - Part-Time](https://job-boards.greenhouse.io/lucidsoftware/jobs/5633294004) -- Salt Lake City, UT; Raleigh, NC (greenhouse)
 
